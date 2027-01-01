@@ -1,94 +1,43 @@
 <p align="center">
-  <img src="assets\bg final.gif">
+  <img src="assets/bg%20final.gif" alt="Hi, I'm Jelyka. Graphic Designer, Data Analyst, AI &amp; Machine Learning Engineer." width="100%">
 </p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/jelyka-mae-dizon-1b2753327/"><img src="https://img.shields.io/badge/LinkedIn-7c3aed?style=flat-square" alt="LinkedIn"></a>
+  <a href="https://medium.com/@adtrastea"><img src="https://img.shields.io/badge/Medium-7c3aed?style=flat-square" alt="Medium"></a>
+  <a href="https://instagram.com/adra.creates"><img src="https://img.shields.io/badge/Instagram-7c3aed?style=flat-square" alt="Instagram"></a>
+  <a href="https://tiktok.com/@adra.creates"><img src="https://img.shields.io/badge/TikTok-7c3aed?style=flat-square" alt="TikTok"></a>
+  <a href="https://patreon.com/adra.creates"><img src="https://img.shields.io/badge/Patreon-7c3aed?style=flat-square" alt="Patreon"></a>
+  <a href="mailto:jelyka05mae@yahoo.com"><img src="https://img.shields.io/badge/Email-7c3aed?style=flat-square" alt="Email"></a>
+</p>
+
+<br>
 
 ### `// stack`
 
-<div align="center">
+**frontend**<br>
+<a href="https://react.dev"><img src="https://img.shields.io/badge/React-4c1d95?style=flat-square" alt="React"></a>
+<a href="https://nextjs.org"><img src="https://img.shields.io/badge/Next.js-4c1d95?style=flat-square" alt="Next.js"></a>
+<a href="https://reactnative.dev"><img src="https://img.shields.io/badge/React%20Native-4c1d95?style=flat-square" alt="React Native"></a>
+<a href="https://vitejs.dev"><img src="https://img.shields.io/badge/Vite-4c1d95?style=flat-square" alt="Vite"></a>
+<a href="https://electronjs.org"><img src="https://img.shields.io/badge/Electron-4c1d95?style=flat-square" alt="Electron"></a>
 
-**frontend**
+**backend**<br>
+<a href="https://python.org"><img src="https://img.shields.io/badge/Python-4c1d95?style=flat-square" alt="Python"></a>
+<a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js-4c1d95?style=flat-square" alt="Node.js"></a>
+<a href="https://mysql.com"><img src="https://img.shields.io/badge/MySQL-4c1d95?style=flat-square" alt="MySQL"></a>
+<a href="https://streamlit.io"><img src="https://img.shields.io/badge/Streamlit-4c1d95?style=flat-square" alt="Streamlit"></a>
 
-[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev)
-[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org)
-[![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactnative.dev)
-[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev)
-[![Electron](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white)](https://electronjs.org)
+**data & ml**<br>
+<a href="https://pandas.pydata.org"><img src="https://img.shields.io/badge/Pandas-4c1d95?style=flat-square" alt="Pandas"></a>
+<a href="https://numpy.org"><img src="https://img.shields.io/badge/NumPy-4c1d95?style=flat-square" alt="NumPy"></a>
+<a href="https://scikit-learn.org"><img src="https://img.shields.io/badge/scikit--learn-4c1d95?style=flat-square" alt="scikit-learn"></a>
+<a href="https://plotly.com"><img src="https://img.shields.io/badge/Plotly-4c1d95?style=flat-square" alt="Plotly"></a>
+<a href="https://powerbi.microsoft.com"><img src="https://img.shields.io/badge/Power%20BI-4c1d95?style=flat-square" alt="Power BI"></a>
 
-**backend & databases**
+**design & tools**<br>
+<a href="https://figma.com"><img src="https://img.shields.io/badge/Figma-4c1d95?style=flat-square" alt="Figma"></a>
+<a href="https://adobe.com/products/illustrator.html"><img src="https://img.shields.io/badge/Illustrator-4c1d95?style=flat-square" alt="Illustrator"></a>
+<a href="https://adobe.com/products/photoshop.html"><img src="https://img.shields.io/badge/Photoshop-4c1d95?style=flat-square" alt="Photoshop"></a>
+<a href="https://git-scm.com"><img src="https://img.shields.io/badge/Git-4c1d95?style=flat-square" alt="Git"></a>
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org)
-[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://mysql.com)
-[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io)
-
-**data science & ml**
-
-[![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org)
-[![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org)
-[![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)](https://plotly.com)
-[![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com)
-
-**design & tooling**
-
-[![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://figma.com)
-[![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)](https://adobe.com/products/illustrator.html)
-[![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)](https://adobe.com/products/photoshop.html)
-[![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com)
-
-</div>
-
-<br/>
-
----
-
-### `// stats`
-
-<div align="center">
-
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=jjjlyk&show_icons=true&hide_border=true&bg_color=0d0020&title_color=a855f7&text_color=c4b5fd&icon_color=7c3aed&include_all_commits=false&count_private=false" />
-&nbsp;
-<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jjjlyk&layout=compact&hide_border=true&bg_color=0d0020&title_color=a855f7&text_color=c4b5fd" />
-
-<br/><br/>
-
-<img src="https://nirzak-streak-stats.vercel.app/?user=jjjlyk&hide_border=true&background=0d0020&ring=7c3aed&fire=a855f7&currStreakLabel=c084fc&sideLabels=c4b5fd&dates=6d28d9" />
-
-</div>
-
-<br/>
-
----
-
-### `// trophies`
-
-<div align="center">
-
-![](https://github-profile-trophy.vercel.app/?username=jjjlyk&theme=onestar&no-frame=true&no-bg=true&margin-w=4&column=7)
-
-</div>
-
-<br/>
-
----
-
-### `// connect`
-
-<div align="center">
-
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/adra.creates)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jelyka-mae-dizon-1b2753327/)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@adtrastea)
-[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok&logoColor=white)](https://tiktok.com/@adra.creates)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jelyka05mae@yahoo.com)
-[![Patreon](https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/adra.creates)
-
-<br/>
-
-[![](https://visitcount.itsvg.in/api?id=jjjlyk&label=profile+views&color=7&icon=6&pretty=true)](https://visitcount.itsvg.in)
-
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b0764,50:6d28d9,100:3b0764&height=100&section=footer" />
