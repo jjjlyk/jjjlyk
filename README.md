@@ -3,41 +3,63 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jelyka-mae-dizon-1b2753327/"><img src="https://img.shields.io/badge/LinkedIn-7c3aed?style=flat-square" alt="LinkedIn"></a>
-  <a href="https://medium.com/@adtrastea"><img src="https://img.shields.io/badge/Medium-7c3aed?style=flat-square" alt="Medium"></a>
-  <a href="https://instagram.com/adra.creates"><img src="https://img.shields.io/badge/Instagram-7c3aed?style=flat-square" alt="Instagram"></a>
-  <a href="https://tiktok.com/@adra.creates"><img src="https://img.shields.io/badge/TikTok-7c3aed?style=flat-square" alt="TikTok"></a>
-  <a href="https://patreon.com/adra.creates"><img src="https://img.shields.io/badge/Patreon-7c3aed?style=flat-square" alt="Patreon"></a>
-  <a href="mailto:jelyka05mae@yahoo.com"><img src="https://img.shields.io/badge/Email-7c3aed?style=flat-square" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/jelyka-mae-dizon-1b2753327/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn"></a>
+  <a href="https://medium.com/@adtrastea"><img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&amp;logo=medium&amp;logoColor=white" alt="Medium"></a>
+  <a href="https://instagram.com/adra.creates"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram"></a>
+  <a href="https://tiktok.com/@adra.creates"><img src="https://img.shields.io/badge/TikTok-000000?style=flat-square&amp;logo=tiktok&amp;logoColor=white" alt="TikTok"></a>
+  <a href="https://patreon.com/adra.creates"><img src="https://img.shields.io/badge/Patreon-F96854?style=flat-square&amp;logo=patreon&amp;logoColor=white" alt="Patreon"></a>
+  <a href="mailto:jelyka05mae@yahoo.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
 </p>
 
-<br>
+### `// about me`
+
+I design things, then I dig into the data behind them.
+
+- 🛰️ Tracking floods from space with [**Signal to Noise**](https://github.com/jjjlyk/Signal-to-Noise), a NASA Space Apps project ([live app](https://signal-to-noise.streamlit.app/))
+- 📧 Finding digital waste in 517k emails with [**UDWD Framework**](https://github.com/jjjlyk/UDWD-Framework) ([live dashboard](https://udwd-framework.streamlit.app/))
+- 🎨 Making graphics as [**@adra.creates**](https://instagram.com/adra.creates)
 
 ### `// stack`
 
-**frontend**<br>
-<a href="https://react.dev"><img src="https://img.shields.io/badge/React-4c1d95?style=flat-square" alt="React"></a>
-<a href="https://nextjs.org"><img src="https://img.shields.io/badge/Next.js-4c1d95?style=flat-square" alt="Next.js"></a>
-<a href="https://reactnative.dev"><img src="https://img.shields.io/badge/React%20Native-4c1d95?style=flat-square" alt="React Native"></a>
-<a href="https://vitejs.dev"><img src="https://img.shields.io/badge/Vite-4c1d95?style=flat-square" alt="Vite"></a>
-<a href="https://electronjs.org"><img src="https://img.shields.io/badge/Electron-4c1d95?style=flat-square" alt="Electron"></a>
+<p align="center">
+  <a href="https://react.dev"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React"></a>
+  <a href="https://nextjs.org"><img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js"></a>
+  <a href="https://reactnative.dev"><img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React Native"></a>
+  <a href="https://vitejs.dev"><img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&amp;logo=vite&amp;logoColor=white" alt="Vite"></a>
+  <a href="https://electronjs.org"><img src="https://img.shields.io/badge/Electron-191970?style=flat-square&amp;logo=electron&amp;logoColor=white" alt="Electron"></a><br>
+  <a href="https://python.org"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"></a>
+  <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js"></a>
+  <a href="https://mysql.com"><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL"></a>
+  <a href="https://streamlit.io"><img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit"></a><br>
+  <a href="https://pandas.pydata.org"><img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="Pandas"></a>
+  <a href="https://numpy.org"><img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&amp;logo=numpy&amp;logoColor=white" alt="NumPy"></a>
+  <a href="https://scikit-learn.org"><img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn"></a>
+  <a href="https://plotly.com"><img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&amp;logo=plotly&amp;logoColor=white" alt="Plotly"></a>
+  <a href="https://powerbi.microsoft.com"><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square" alt="Power BI"></a><br>
+  <a href="https://figma.com"><img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&amp;logo=figma&amp;logoColor=white" alt="Figma"></a>
+  <a href="https://adobe.com/products/illustrator.html"><img src="https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square" alt="Illustrator"></a>
+  <a href="https://adobe.com/products/photoshop.html"><img src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square" alt="Photoshop"></a>
+  <a href="https://git-scm.com"><img src="https://img.shields.io/badge/Git-F05033?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git"></a>
+</p>
 
-**backend**<br>
-<a href="https://python.org"><img src="https://img.shields.io/badge/Python-4c1d95?style=flat-square" alt="Python"></a>
-<a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js-4c1d95?style=flat-square" alt="Node.js"></a>
-<a href="https://mysql.com"><img src="https://img.shields.io/badge/MySQL-4c1d95?style=flat-square" alt="MySQL"></a>
-<a href="https://streamlit.io"><img src="https://img.shields.io/badge/Streamlit-4c1d95?style=flat-square" alt="Streamlit"></a>
+### `// stats`
 
-**data & ml**<br>
-<a href="https://pandas.pydata.org"><img src="https://img.shields.io/badge/Pandas-4c1d95?style=flat-square" alt="Pandas"></a>
-<a href="https://numpy.org"><img src="https://img.shields.io/badge/NumPy-4c1d95?style=flat-square" alt="NumPy"></a>
-<a href="https://scikit-learn.org"><img src="https://img.shields.io/badge/scikit--learn-4c1d95?style=flat-square" alt="scikit-learn"></a>
-<a href="https://plotly.com"><img src="https://img.shields.io/badge/Plotly-4c1d95?style=flat-square" alt="Plotly"></a>
-<a href="https://powerbi.microsoft.com"><img src="https://img.shields.io/badge/Power%20BI-4c1d95?style=flat-square" alt="Power BI"></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=jjjlyk&amp;border_radius=12&amp;disable_animations=true&amp;background=ffffff&amp;border=d0d7de&amp;stroke=d0d7de&amp;ring=0969da&amp;fire=0969da&amp;currStreakLabel=0969da&amp;currStreakNum=0969da&amp;sideNums=0969da&amp;sideLabels=24292f&amp;dates=57606a">
+    <img src="https://streak-stats.demolab.com/?user=jjjlyk&amp;border_radius=12&amp;disable_animations=true&amp;background=0d1117&amp;border=30363d&amp;stroke=30363d&amp;ring=58a6ff&amp;fire=58a6ff&amp;currStreakLabel=58a6ff&amp;currStreakNum=58a6ff&amp;sideNums=58a6ff&amp;sideLabels=c9d1d9&amp;dates=8b949e" alt="Contribution streak" width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://gitcard-studio.creativecode.com.co/api/languages?username=jjjlyk&amp;locale=en&amp;theme=light">
+    <img src="https://gitcard-studio.creativecode.com.co/api/languages?username=jjjlyk&amp;locale=en&amp;theme=dark" alt="Most used languages" width="49%">
+  </picture>
+</p>
 
-**design & tools**<br>
-<a href="https://figma.com"><img src="https://img.shields.io/badge/Figma-4c1d95?style=flat-square" alt="Figma"></a>
-<a href="https://adobe.com/products/illustrator.html"><img src="https://img.shields.io/badge/Illustrator-4c1d95?style=flat-square" alt="Illustrator"></a>
-<a href="https://adobe.com/products/photoshop.html"><img src="https://img.shields.io/badge/Photoshop-4c1d95?style=flat-square" alt="Photoshop"></a>
-<a href="https://git-scm.com"><img src="https://img.shields.io/badge/Git-4c1d95?style=flat-square" alt="Git"></a>
+### `// trophies`
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://gitcard-studio.creativecode.com.co/api/trophies?username=jjjlyk&amp;locale=en&amp;theme=light">
+    <img src="https://gitcard-studio.creativecode.com.co/api/trophies?username=jjjlyk&amp;locale=en&amp;theme=dark" alt="GitHub trophies" width="60%">
+  </picture>
+</p>
