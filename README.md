@@ -22,6 +22,12 @@ I design things, then I dig into the data behind them.
 ### `// stack`
 
 <p align="center">
+  <a href="https://github.com/PiyushSuthar/github-readme-quotes">
+    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;border=true&amp;quote=Don%27t%20be%20too%20hard%20on%20yourself%2C%20it%27s%20your%20first%20time%20living%20too.&amp;author=Hoshi&amp;backgroundColor=000000&amp;quoteColor=9745f5&amp;authorColor=ffffff&amp;symbolColor=9745f5" alt="Don't be too hard on yourself, it's your first time living too.">
+  </a>
+</p>
+
+<p align="center">
   <a href="https://react.dev"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React"></a>
   <a href="https://nextjs.org"><img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js"></a>
   <a href="https://reactnative.dev"><img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React Native"></a>
@@ -45,10 +51,7 @@ I design things, then I dig into the data behind them.
 ### `// stats`
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=jjjlyk&amp;border_radius=12&amp;disable_animations=true&amp;background=ffffff&amp;border=d0d7de&amp;stroke=d0d7de&amp;ring=0969da&amp;fire=0969da&amp;currStreakLabel=0969da&amp;currStreakNum=0969da&amp;sideNums=0969da&amp;sideLabels=24292f&amp;dates=57606a">
-    <img src="https://streak-stats.demolab.com/?user=jjjlyk&amp;border_radius=12&amp;disable_animations=true&amp;background=0d1117&amp;border=30363d&amp;stroke=30363d&amp;ring=58a6ff&amp;fire=58a6ff&amp;currStreakLabel=58a6ff&amp;currStreakNum=58a6ff&amp;sideNums=58a6ff&amp;sideLabels=c9d1d9&amp;dates=8b949e" alt="Contribution streak" width="49%">
-  </picture>
+  <img src="https://streak-stats.demolab.com/?user=jjjlyk&amp;theme=midnight-purple&amp;border_radius=12&amp;disable_animations=true" alt="Contribution streak" width="49%">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://gitcard-studio.creativecode.com.co/api/languages?username=jjjlyk&amp;locale=en&amp;theme=light">
     <img src="https://gitcard-studio.creativecode.com.co/api/languages?username=jjjlyk&amp;locale=en&amp;theme=dark" alt="Most used languages" width="49%">
@@ -63,3 +66,5 @@ I design things, then I dig into the data behind them.
     <img src="https://gitcard-studio.creativecode.com.co/api/trophies?username=jjjlyk&amp;locale=en&amp;theme=dark" alt="GitHub trophies" width="60%">
   </picture>
 </p>
+
+<a href="https://github-readme-insight-terminal-asci.vercel.app/"><img src="https://github-readme-insight-terminal-asci.vercel.app/svg/graph?user=jjjlyk&amp;theme=mac" alt="GitHub contribution graph"></a>
