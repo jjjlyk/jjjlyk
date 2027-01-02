@@ -11,7 +11,7 @@
   <a href="mailto:jelyka05mae@yahoo.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
 </p>
 
-### `// about me`
+### ᯓ★ about me
 
 I design things, then I dig into the data behind them.
 
@@ -19,13 +19,13 @@ I design things, then I dig into the data behind them.
 - 📧 Finding digital waste in 517k emails with [**UDWD Framework**](https://github.com/jjjlyk/UDWD-Framework) ([live dashboard](https://udwd-framework.streamlit.app/))
 - 🎨 Making graphics as [**@adra.creates**](https://instagram.com/adra.creates)
 
-### `// stack`
-
 <p align="center">
   <a href="https://github.com/PiyushSuthar/github-readme-quotes">
     <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;border=true&amp;quote=Don%27t%20be%20too%20hard%20on%20yourself%2C%20it%27s%20your%20first%20time%20living%20too.&amp;author=Hoshi&amp;backgroundColor=000000&amp;quoteColor=9745f5&amp;authorColor=ffffff&amp;symbolColor=9745f5" alt="Don't be too hard on yourself, it's your first time living too.">
   </a>
 </p>
+
+### ᯓ★ stack
 
 <p align="center">
   <a href="https://react.dev"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React"></a>
@@ -48,7 +48,7 @@ I design things, then I dig into the data behind them.
   <a href="https://git-scm.com"><img src="https://img.shields.io/badge/Git-F05033?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git"></a>
 </p>
 
-### `// stats`
+### ᯓ★ stats
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=jjjlyk&amp;theme=midnight-purple&amp;border_radius=12&amp;disable_animations=true" alt="Contribution streak" width="49%">
@@ -58,7 +58,7 @@ I design things, then I dig into the data behind them.
   </picture>
 </p>
 
-### `// trophies`
+### ᯓ★ trophies
 
 <p align="center">
   <picture>
