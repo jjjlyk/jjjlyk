@@ -67,4 +67,4 @@ I design things, then I dig into the data behind them.
   </picture>
 </p>
 
-<a href="https://github-readme-insight-terminal-asci.vercel.app/"><img src="https://github-readme-insight-terminal-asci.vercel.app/svg/graph?user=jjjlyk&amp;theme=mac" alt="GitHub contribution graph"></a>
+<a href="https://github-readme-insight-terminal-asci.vercel.app/"><img src="assets/terminal.svg" alt="GitHub contribution graph"></a>
