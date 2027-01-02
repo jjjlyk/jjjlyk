@@ -21,21 +21,40 @@ jobs:
           curl -fsSL --retry 3 --max-time 60 -o /tmp/terminal.svg \
             "https://github-readme-insight-terminal-asci.vercel.app/svg/graph?user=${{ github.repository_owner }}&theme=mac"
           grep -q "GitHub contribution graph" /tmp/terminal.svg
-          sed -e 's/#1e1e1e/#000000/g' \
-              -e 's/#292929/#9745f5/g' \
-              -e 's/#3a3a3a/#1a0b2e/g' \
-              -e 's/#2d333b/#1c1326/g' \
-              -e 's/#0e4429/#4a1f80/g' \
-              -e 's/#006d32/#6b2fb3/g' \
-              -e 's/#26a641/#9745f5/g' \
-              -e 's/#39d353/#c99bff/g' \
-              -e 's/#98c379/#9745f5/g' \
-              -e 's/#61afef/#c99bff/g' \
-              /tmp/terminal.svg > assets/terminal.svg
+          sed \
+            -e '/^<rect.*fill="#3a3a3a"/d' \
+            -e 's/height="[0-9]*" rx="0" fill="#1e1e1e"/height="1" fill="#9745f5" opacity=".4"/' \
+            -e 's/fill="#292929"/fill="none" stroke="#9745f5" stroke-width="2"/' \
+            -e 's/#ffffff/#1f2328/g' \
+            -e 's/#c5c8c6/#424a53/g' \
+            -e 's/#8b949e/#6e7781/g' \
+            -e 's/#a8a8a8/#6e7781/g' \
+            -e 's/#2d333b/#ece6f7/g' \
+            -e 's/#0e4429/#d3b8ff/g' \
+            -e 's/#006d32/#b488fb/g' \
+            -e 's/#26a641/#9745f5/g' \
+            -e 's/#39d353/#5b1fb0/g' \
+            -e 's/#98c379/#8432e8/g' \
+            -e 's/#61afef/#6a3fb5/g' \
+            /tmp/terminal.svg > assets/terminal.svg
+          sed \
+            -e '/^<rect.*fill="#3a3a3a"/d' \
+            -e 's/height="[0-9]*" rx="0" fill="#1e1e1e"/height="1" fill="#a673ff" opacity=".4"/' \
+            -e 's/fill="#292929"/fill="none" stroke="#a673ff" stroke-width="2"/' \
+            -e 's/#8b949e/#b9acd4/g' \
+            -e 's/#a8a8a8/#b9acd4/g' \
+            -e 's/#2d333b/#2a2140/g' \
+            -e 's/#0e4429/#6b3fb8/g' \
+            -e 's/#006d32/#8450d6/g' \
+            -e 's/#26a641/#a673ff/g' \
+            -e 's/#39d353/#e2ccff/g' \
+            -e 's/#98c379/#bb92ff/g' \
+            -e 's/#61afef/#e2ccff/g' \
+            /tmp/terminal.svg > assets/terminal-dark.svg
       - name: Save it
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/terminal.svg
+          git add assets/terminal.svg assets/terminal-dark.svg
           git diff --cached --quiet || git commit -m "Update terminal graph"
           git push
