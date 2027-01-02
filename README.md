@@ -24,6 +24,9 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/quote-dark.svg"><img src="assets/quote.svg" alt="Don't be too hard on yourself, it's your first time living too. - Hoshi" width="31%"></picture>
 </p>
 
+- 🛰️ Tracking floods from space with [**Signal to Noise**](https://github.com/jjjlyk/Signal-to-Noise), a NASA Space Apps project ([live app](https://signal-to-noise.streamlit.app/))
+- 📧 Finding digital waste in 517k emails with [**UDWD Framework**](https://github.com/jjjlyk/UDWD-Framework) ([live dashboard](https://udwd-framework.streamlit.app/))
+
 ### ᯓ★ stack & skills
 
 <p align="center">
