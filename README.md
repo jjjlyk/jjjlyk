@@ -54,8 +54,6 @@
 
 <p align="center">
   <a href="https://ko-fi.com/adracreates"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kofi-button-dark.svg"><img src="assets/kofi-button.svg" alt="Support me on Ko-fi" width="230"></picture></a>
-  <a href="https://ko-fi.com/adracreates"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/views-button-dark.svg"><img src="assets/views-button.svg" alt="Profile views" width="230"></picture></a>
-  <img src="https://gitcard-studio.creativecode.com.co/api/views?username=jjjlyk" alt="" width="1" height="1">
 </p>
 
 <p align="center">
