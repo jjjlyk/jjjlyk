@@ -1,0 +1,41 @@
+name: Purple terminal graph
+
+on:
+  schedule:
+    - cron: "23 17 * * *" # once a day
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/terminal.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download the graph and recolor it
+        run: |
+          mkdir -p assets
+          curl -fsSL --retry 3 --max-time 60 -o /tmp/terminal.svg \
+            "https://github-readme-insight-terminal-asci.vercel.app/svg/graph?user=${{ github.repository_owner }}&theme=mac"
+          grep -q "GitHub contribution graph" /tmp/terminal.svg
+          sed -e 's/#1e1e1e/#000000/g' \
+              -e 's/#292929/#9745f5/g' \
+              -e 's/#3a3a3a/#1a0b2e/g' \
+              -e 's/#2d333b/#1c1326/g' \
+              -e 's/#0e4429/#4a1f80/g' \
+              -e 's/#006d32/#6b2fb3/g' \
+              -e 's/#26a641/#9745f5/g' \
+              -e 's/#39d353/#c99bff/g' \
+              -e 's/#98c379/#9745f5/g' \
+              -e 's/#61afef/#c99bff/g' \
+              /tmp/terminal.svg > assets/terminal.svg
+      - name: Save it
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/terminal.svg
+          git diff --cached --quiet || git commit -m "Update terminal graph"
+          git push
