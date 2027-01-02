@@ -8,23 +8,24 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/jelyka-mae-dizon-1b2753327/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-linkedin-dark.svg"><img src="assets/social-linkedin.svg" alt="LinkedIn" width="44"></picture></a>&nbsp;
   <a href="https://medium.com/@adtrastea"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-medium-dark.svg"><img src="assets/social-medium.svg" alt="Medium" width="44"></picture></a>&nbsp;
+  <a href="https://adracreates.substack.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-substack-dark.svg"><img src="assets/social-substack.svg" alt="Substack" width="44"></picture></a>&nbsp;
   <a href="https://instagram.com/adra.creates"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-instagram-dark.svg"><img src="assets/social-instagram.svg" alt="Instagram" width="44"></picture></a>&nbsp;
+  <a href="https://www.threads.com/@jjjlyk_"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-threads-dark.svg"><img src="assets/social-threads.svg" alt="Threads" width="44"></picture></a>&nbsp;
+  <a href="https://x.com/jjlyk_"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-x-dark.svg"><img src="assets/social-x.svg" alt="X" width="44"></picture></a>&nbsp;
   <a href="https://tiktok.com/@adra.creates"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-tiktok-dark.svg"><img src="assets/social-tiktok.svg" alt="TikTok" width="44"></picture></a>&nbsp;
-  <a href="https://patreon.com/adra.creates"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-patreon-dark.svg"><img src="assets/social-patreon.svg" alt="Patreon" width="44"></picture></a>&nbsp;
+  <a href="https://ko-fi.com/adracreates"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-kofi-dark.svg"><img src="assets/social-kofi.svg" alt="Ko-fi" width="44"></picture></a>&nbsp;
   <a href="mailto:jelyka05mae@yahoo.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-email-dark.svg"><img src="assets/social-email.svg" alt="Email" width="44"></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/quote-dark.svg"><img align="right" width="260" src="assets/quote.svg" alt="Don't be too hard on yourself, it's your first time living too. - Hoshi"></picture>
-
 ### ᯓ★ about me
 
-I design things, then I dig into the data behind them.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about.svg" alt="Currently working at Willis Towers Watson. Currently learning SQL. Computer Science graduate, specializing in Data Science. Making graphics as @adra.creates. I adore simulator games. Email: jelyka05mae@yahoo.com" width="67%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/quote-dark.svg"><img src="assets/quote.svg" alt="Don't be too hard on yourself, it's your first time living too. - Hoshi" width="31%"></picture>
+</p>
 
 - 🛰️ Tracking floods from space with [**Signal to Noise**](https://github.com/jjjlyk/Signal-to-Noise), a NASA Space Apps project ([live app](https://signal-to-noise.streamlit.app/))
 - 📧 Finding digital waste in 517k emails with [**UDWD Framework**](https://github.com/jjjlyk/UDWD-Framework) ([live dashboard](https://udwd-framework.streamlit.app/))
-- 🎨 Making graphics as [**@adra.creates**](https://instagram.com/adra.creates)
-
-<br clear="both">
 
 ### ᯓ★ stack & skills
 
@@ -53,3 +54,16 @@ I design things, then I dig into the data behind them.
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg"><img src="assets/terminal.svg" alt="GitHub contribution graph"></picture>
+
+<p align="center">
+  <a href="https://ko-fi.com/adracreates"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kofi-button-dark.svg"><img src="assets/kofi-button.svg" alt="Support me on Ko-fi" width="230"></picture></a>
+  <br>
+  <a href="https://ko-fi.com/adracreates"><img src="https://gitcard-studio.creativecode.com.co/api/views?username=jjjlyk&amp;label=Profile%20views&amp;color=8432e8" alt="Profile views"></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+    <img src="assets/footer.svg" alt="" width="100%">
+  </picture>
+</p>
