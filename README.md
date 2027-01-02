@@ -14,13 +14,13 @@
   <a href="https://x.com/jjlyk_"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-x-dark.svg"><img src="assets/social-x.svg" alt="X" width="44"></picture></a>&nbsp;
   <a href="https://tiktok.com/@adra.creates"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-tiktok-dark.svg"><img src="assets/social-tiktok.svg" alt="TikTok" width="44"></picture></a>&nbsp;
   <a href="https://ko-fi.com/adracreates"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-kofi-dark.svg"><img src="assets/social-kofi.svg" alt="Ko-fi" width="44"></picture></a>&nbsp;
-  <a href="mailto:jelyka05mae@yahoo.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-email-dark.svg"><img src="assets/social-email.svg" alt="Email" width="44"></picture></a>
+  <a href="mailto:jelykamae05@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-email-dark.svg"><img src="assets/social-email.svg" alt="Email" width="44"></picture></a>
 </p>
 
 ### ᯓ★ about me
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about.svg" alt="Currently working at Willis Towers Watson. Currently learning SQL. Computer Science graduate, specializing in Data Science. Making graphics as @adra.creates. I adore simulator games. Email: jelyka05mae@yahoo.com" width="67%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about.svg" alt="Currently working at Willis Towers Watson. Currently learning SQL. Computer Science graduate, specializing in Data Science. Making graphics as @adra.creates. I adore simulator games. Email: jelykamae05@gmail.com" width="67%"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/quote-dark.svg"><img src="assets/quote.svg" alt="Don't be too hard on yourself, it's your first time living too. - Hoshi" width="31%"></picture>
 </p>
 
@@ -54,8 +54,8 @@
 
 <p align="center">
   <a href="https://ko-fi.com/adracreates"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kofi-button-dark.svg"><img src="assets/kofi-button.svg" alt="Support me on Ko-fi" width="230"></picture></a>
-  <br>
-  <a href="https://ko-fi.com/adracreates"><img src="https://gitcard-studio.creativecode.com.co/api/views?username=jjjlyk&amp;label=Profile%20views&amp;color=8432e8" alt="Profile views"></a>
+  <a href="https://ko-fi.com/adracreates"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/views-button-dark.svg"><img src="assets/views-button.svg" alt="Profile views" width="230"></picture></a>
+  <img src="https://gitcard-studio.creativecode.com.co/api/views?username=jjjlyk" alt="" width="1" height="1">
 </p>
 
 <p align="center">
