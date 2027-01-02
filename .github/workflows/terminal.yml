@@ -2,7 +2,7 @@ name: Purple terminal graph
 
 on:
   schedule:
-    - cron: "23 17 * * *" # once a day
+    - cron: "23 * * * *" # once an hour
   workflow_dispatch:
   push:
     paths: [".github/workflows/terminal.yml"]
@@ -19,7 +19,7 @@ jobs:
         run: |
           mkdir -p assets
           curl -fsSL --retry 3 --max-time 60 -o /tmp/terminal.svg \
-            "https://github-readme-insight-terminal-asci.vercel.app/svg/graph?user=${{ github.repository_owner }}&theme=mac"
+            "https://github-readme-insight-terminal-asci.vercel.app/svg/graph?user=${{ github.repository_owner }}&theme=mac&t=$(date +%s)"
           grep -q "GitHub contribution graph" /tmp/terminal.svg
           sed \
             -e '/^<rect.*fill="#3a3a3a"/d' \

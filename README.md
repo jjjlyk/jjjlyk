@@ -52,4 +52,4 @@ I design things, then I dig into the data behind them.
   </picture>
 </p>
 
-<a href="https://github-readme-insight-terminal-asci.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg"><img src="assets/terminal.svg" alt="GitHub contribution graph"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg"><img src="assets/terminal.svg" alt="GitHub contribution graph"></picture>
